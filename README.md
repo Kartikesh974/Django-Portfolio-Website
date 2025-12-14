@@ -1,2 +1,15 @@
-# Django-Portfolio-Website
-Dynamic personal portfolio website built with Django and MySQL to showcase projects, skills, education, and resume. Features secure PDF resume access, responsive design, and database-driven project management for easy updates and professional presentation.
+## Django Portofolio Example
+
+this is a basic portfolio in dark mode
+![](./screenshot.png)
+
+### Installation
+
+```
+git clone https://github.com/FaztWeb/django-portfolio-simple.git
+cd django-portfolio-simple
+pip install -r requirements.txt
+python manage.py runserver
+```
+
+now you can visit <a href="http://localhost:8000" target="_blank">http://localhost:8000</a>
